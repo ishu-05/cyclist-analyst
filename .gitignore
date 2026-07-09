@@ -1,0 +1,16 @@
+# Data files 
+data/raw/
+data/cleaned/
+*.csv
+
+# Power BI temp/lock files
+*.pbix.lock
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
