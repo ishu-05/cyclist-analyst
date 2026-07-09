@@ -113,7 +113,7 @@ cyclistic-analysis/
 │   ├── 04_seasonal_trends.sql
 │   └── 05_bike_type_preference.sql
 ├── dashboard/
-│   ├── cyclistic_dashboard.pbix
-│   └── cyclistic_dashboard.png
+│   ├── cyclistic_dashboard.html
+│   └── cyclistic_dashboard.pdf
 └── README.md
 ```
